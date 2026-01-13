@@ -2,7 +2,7 @@ CC=gcc
 C_FLAGS=-Wall -g -Wno-unused
 L_FLAGS=-fsanitize=address,undefined,leak
 
-TARGET=main.c
+TARGET=main
 FILES=${TARGET}.o
 
 .PHONY: clean all
